@@ -1,6 +1,6 @@
 {
   "name": "ratebucket",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Token-bucket rate limiter with fair FIFO waiting, weighted costs, and AbortSignal support. Zero dependencies.",
   "keywords": [
     "rate-limit",
